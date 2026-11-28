@@ -1,0 +1,1 @@
+# Perishable-Inventory-Waste-Prediction-Using-ANN
